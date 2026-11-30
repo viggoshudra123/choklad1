@@ -1,0 +1,136 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  color: #2b1a12;
+  background-color: #ffffff;
+}
+
+a {
+  color: #2b1a12;
+  text-decoration: none;
+}
+
+/* ---------- HEADER (flexbox) ---------- */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 40px;
+  border-bottom: 1px solid #ddd;
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: bold;
+}
+
+nav {
+  display: flex;
+  gap: 24px;
+}
+
+nav a:hover,
+.aktiv {
+  border-bottom: 2px solid #2b1a12;
+}
+
+/* ---------- HERO (flexbox för att centrera texten) ---------- */
+.hero {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 350px;
+  margin: 30px 40px;
+  background-color: #5a3a2a;
+  background-image: url("bilder/hero.jpg");
+  background-size: cover;
+  background-position: center;
+  color: white;
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: 40px;
+  margin-bottom: 10px;
+}
+
+/* ---------- PRODUKTER (grid) ---------- */
+h2 {
+  margin: 0 40px 20px;
+  font-size: 24px;
+}
+
+.produkter {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 20px;
+  margin: 0 40px 50px;
+}
+
+.kort {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 15px;
+  border: 1px solid #ccc;
+}
+
+.kort img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  background-color: #eee;
+  margin-bottom: 12px;
+}
+
+.kort p {
+  margin: 6px 0 15px;
+  color: #666;
+}
+
+button {
+  width: 100%;
+  padding: 10px;
+  background-color: #2b1a12;
+  color: white;
+  border: none;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #5a3a2a;
+}
+
+/* ---------- FOOTER (flexbox) ---------- */
+footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 40px;
+  border-top: 1px solid #ddd;
+  font-size: 14px;
+}
+
+.social {
+  display: flex;
+  gap: 10px;
+}
+
+/* ---------- MOBIL ---------- */
+@media (max-width: 700px) {
+  .produkter {
+    grid-template-columns: 1fr;
+  }
+
+  header {
+    flex-direction: column;
+    gap: 10px;
+  }
+}
